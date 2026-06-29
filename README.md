@@ -99,6 +99,10 @@ and **Import .json** to load it back.
 ├── index.html     # the entire app (markup + CSS + JS inlined)
 ├── README.md      # this file
 ├── CLAUDE.md      # architecture + handoff notes for Claude Code / contributors
+├── docs/
+│   ├── REQUIREMENTS.md  # the confirmed spec
+│   ├── DECISIONS.md     # design rationale
+│   └── IDEAS.md         # backlog, proposed d10 effects, open items
 ├── LICENSE        # MIT (set the copyright holder)
 ├── package.json   # convenience scripts only — no dependencies
 ├── .gitignore

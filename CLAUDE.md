@@ -7,6 +7,13 @@ Handoff notes for Claude Code (and humans) working on this project.
 A two-window tabletop combat scoreboard. One **player-facing board** and one **DM
 control panel**, both served from a single `index.html`. The role is chosen by URL hash.
 
+## Project docs
+
+- [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) — the confirmed spec (what it must do).
+- [`docs/DECISIONS.md`](docs/DECISIONS.md) — why it's built this way.
+- [`docs/IDEAS.md`](docs/IDEAS.md) — backlog, the proposed d10 effects, and open items to revisit.
+- `README.md` — user-facing quick start, deploy, features, shortcuts.
+
 ### Hard constraints (do not break these)
 
 - **Single file.** All markup, CSS, and JS live in `index.html`. No build step, no
@@ -135,8 +142,7 @@ No automated tests yet. Manual smoke test:
 A Playwright E2E suite would be a reasonable future addition (drive two pages, assert the
 board DOM reflects control actions). Keep it out of the shipped file.
 
-## IDEAS — proposed d10 effects (not yet wired in)
+## IDEAS / backlog
 
-Small, flavorful, low-impact. Candidates for `dice.faces` defaults:
-Opposites Attract; Repulsion Field; Second Wind; Crossed Wires; Lucky Penny; Heavy Air;
-Momentum Shift; Tailwind; Echo; Glint of Hope. (See chat history for full descriptions.)
+The proposed d10 default effects, unbuilt feature suggestions, and open decisions to revisit
+live in [`docs/IDEAS.md`](docs/IDEAS.md). Nothing there is wired into `index.html` yet.
