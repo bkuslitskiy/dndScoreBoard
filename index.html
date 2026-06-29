@@ -297,9 +297,9 @@ input[type=number]{width:5.5em}
 .statbox .sname{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);display:flex;justify-content:space-between;align-items:center}
 .statbox .sname .tag{color:var(--accent)}
 .statbox .sctl{display:flex;align-items:center;gap:.25em;margin-top:.35em}
-.statbox .sctl input{width:3.4em;text-align:center}
+.statbox .sctl input{width:4.8em;text-align:center;padding-right:1.2em}
 .statbox .smax{display:flex;align-items:center;gap:.3em;margin-top:.3em;font-size:11px;color:var(--ink-faint)}
-.statbox .smax input{width:3.4em}
+.statbox .smax input{width:4.8em;padding-right:1.2em}
 .chips{display:flex;flex-wrap:wrap;gap:.3em;align-items:center}
 .chip{display:inline-flex;align-items:center;gap:.35em;background:#202634;border:1px solid var(--line);border-radius:1em;padding:.12em .2em .12em .6em;font-size:12px}
 .chip button{background:none;border:none;color:var(--ink-faint);cursor:pointer;font-size:13px;line-height:1;padding:0 .2em}
@@ -857,8 +857,7 @@ function renderAlert(){
   alertCurId=a.id;
   host.className="";
   const track=el("div","alert-track");
-  // duplicate text with a dot so the loop reads continuously
-  track.innerHTML = escapeHTML(a.text)+'<span class="dot">●</span>'+escapeHTML(a.text)+'<span class="dot">●</span>';
+  track.innerHTML = escapeHTML(a.text)+'<span class="dot">●</span>';
   host.innerHTML=""; host.appendChild(track);
   const passes=Math.max(1, Number(a.passes)||1);
   // duration scales with text length for a steady speed
